@@ -1,5 +1,5 @@
 # Akshat Singh Rajawat
-B.Tech CSE @ MITS Gwalior ('30) · IOQM qualifier · JEE Advanced qualified
+B.Tech CSE @ MITS Gwalior ('30) · IOQM qualifier · JEE qualified
 
 I care about why a solution works — and why the obvious approach fails — 
 more than getting to a working answer fast. This profile is a running 
