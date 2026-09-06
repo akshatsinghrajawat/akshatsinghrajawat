@@ -6,15 +6,12 @@ I care about why a solution works — and why the obvious approach fails — mor
 ## Projects
 
 [optimal-search-strategies](https://github.com/akshatsinghrajawat/optimal-search-strategies) — `C++`
-Proves the ⌈log₂N⌉ information-theoretic lower bound on search, then verifies it empirically with a 100k-trial Monte Carlo simulation.
-
-[dsa-log](https://github.com/akshatsinghrajawat/DSA-LOG) — `C++`
-Problems solved with written reasoning behind each solution — the wrong approaches included, because that's where the learning actually is.
+Binary search, interpolation search, entropy-optimal search, and Knuth's DP-optimal BST, each checked against information-theoretic bounds with Monte Carlo simulation — not just claimed. Six real bugs found and fixed along the way, documented in the README.
 
 ## Currently building
 
 [matching-engine](https://github.com/akshatsinghrajawat/Matching-Engine) — `C++`
-Limit order book, price-time priority. Insert and cancel are in with invariant tests, CI running both a release build and an ASan/UBSan build. Matching logic, O(1) cancel, and benchmarks are next — not done yet, which is why this is here and not above.
+Limit order book, price-time priority. Insert, cancel (O(1) amortized via iterator caching), and price-time ordering are in, with invariant tests and CI running both a release build and an ASan/UBSan build. Matching logic and benchmarks are next.
 
 ## Numbers
 
