@@ -1,5 +1,5 @@
 <img src="assets/banner.svg" width="100%" alt="banner" />
-# Akshat Singh Rajawat
+## Akshat Singh Rajawat
 
 B.Tech CSE @ MITS Gwalior ('30) · IOQM qualifier · JEE qualified
 
