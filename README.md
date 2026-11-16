@@ -11,10 +11,13 @@ I care about why a solution works — and why the obvious approach fails — mor
 [search-bounds-verified](https://github.com/akshatsinghrajawat/search-bounds-verified) — `C++`
 Binary search, interpolation search, entropy-optimal search, Knuth's DP-optimal BST, and search under an unreliable oracle — each checked against information-theoretic bounds with Monte Carlo simulation, not just claimed. Nine real bugs found and fixed along the way, documented in the README.
 
+[limit-order-matching-engine](https://github.com/akshatsinghrajawat/limit-order-matching-engine) — `C++`
+Limit order book with price-time priority, specified in writing before it was coded. Zero hot-path allocations, byte-exact deterministic replay, and an independent oracle, exhaustive search and a 163-mutant suite cross-checking it. v1.0.0 is tagged, benchmarks are pinned-core, and the README documents what is still unexplained or unbuilt.
+
 ## Currently building
 
-[limit-order-matching-engine](https://github.com/akshatsinghrajawat/limit-order-matching-engine) — `C++`
-Limit order book, strict price-time priority. Order pool with generation-counter handles (O(1) exact cancel, no amortization, no iterators — a stale handle is rejected, not silently reused), an intrusive per-level FIFO list, and a naive matcher — insert, cross, partial fill, cancel — passing conformance tests under ASan/UBSan. Modify semantics, self-trade prevention, and a reference oracle for differential fuzz testing are next.
+NASDAQ ITCH 5.0 decoder and order book builder — `C++`
+Written from the spec and checked against the matching engine.
 
 ## Numbers
 
