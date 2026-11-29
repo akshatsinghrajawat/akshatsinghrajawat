@@ -21,7 +21,7 @@ Written from the spec and checked against the matching engine.
 
 ## Numbers
 
-- ~150 DSA problems solved and counting
+- ~450 DSA problems solved and counting
 - Active on Codeforces and LeetCode
 
 ## Contact
