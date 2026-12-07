@@ -16,7 +16,7 @@ Limit order book with price-time priority, specified in writing before it was co
 
 ## Currently building
 
-NASDAQ ITCH 5.0 decoder and order book builder — `C++`
+[NASDAQ ITCH 5.0 decoder and order book builder](https://github.com/akshatsinghrajawat/itch-feed-handler) — `C++`
 Written from the spec and checked against the matching engine.
 
 ## Numbers
