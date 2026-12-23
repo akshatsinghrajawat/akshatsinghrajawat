@@ -17,6 +17,8 @@ Most of my work is in C++ and Rust. I'm particularly interested in database inte
 - **ClickHouse** — Reused Iceberg manifest pruners across manifests with matching partition and schema inputs. [#133243](https://github.com/ClickHouse/ClickHouse/pull/133243)
 - **Aeron** — Fixed a case where a follower could wait indefinitely after losing its leader during replay, and corrected a page-boundary check on empty fragments. [#2272](https://github.com/aeron-io/aeron/pull/2272) · [#2263](https://github.com/aeron-io/aeron/pull/2263)
 - **QuantLib** — Replaced repeated historical fixing lookups with a single forward traversal in overnight coupon pricers. [#3064](https://github.com/lballabio/QuantLib/pull/3064)
+- **MariaDB** — Fixed stale index hint state that could change the execution plan of a prepared statement between executions. [#6547](https://github.com/MariaDB/server/pull/6547)
+- **HPX (CCCL)** — Fixed tests that called `thrust::reduce` instead of `thrust::transform_reduce`, leaving the latter untested. [#50](https://github.com/TheHPXProject/cccl/pull/50)
 
 **Other patches**
 
